@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://b62uq2w56penj"]
+
+[ext_resource type="Script" path="res://scripts/MainMenu.gd" id="1_ud40v"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1_ud40v")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.101961, 0.0392157, 0.180392, 1)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 500.0
+offset_top = 300.0
+offset_right = 542.0
+offset_bottom = 323.0
+text = "TAROT
+
+"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 490.0
+offset_top = 350.0
+offset_right = 577.0
+offset_bottom = 381.0
+text = "Comenzar
+"
